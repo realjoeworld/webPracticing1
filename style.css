@@ -1,0 +1,66 @@
+body {
+  background-color: rgb(9, 12, 36);
+}
+
+.container {
+  width: 80%;
+  background-color: rgb(18, 18, 62);
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.header {
+  display: flex;
+  align-items: center; /* vertically center image + text */
+  padding: 20px;
+  color: white;
+  gap: 20px; /* space between image and text */
+}
+
+.header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column; /* stack h1 and p vertically */
+  justify-content: center;
+}
+
+.header h1 {
+  font-size: 60px;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.header p {
+  font-size: 16px;
+  margin: 0;
+  color: darkgrey;
+}
+
+.header-text .email::before {
+  content: "✉️ "; /* or use 📧 or 📩 */
+  font-size: 18px;
+}
+
+.header-text .email {
+  padding-top: 10px;
+  padding-right: 5px;
+}
+
+.header-text .phone::before {
+  content: "📞 "; /* or ☎️ */
+  font-size: 18px;
+}
+
+.header-text .phone {
+  display: inline;
+  padding-top: 10px;
+  grid-auto-flow: column;
+}
