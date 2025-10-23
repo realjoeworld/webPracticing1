@@ -54,13 +54,16 @@ body {
   padding-right: 5px;
 }
 
-.header-text .phone::before {
-  content: "📞 "; /* or ☎️ */
-  font-size: 18px;
+.header-text .phone::befor.contact-info {
+  display: flex;
+  gap: 20px;
+  padding-top: 10px;
 }
 
 .header-text .phone {
   display: inline;
+  padding-top: 0;
+}play: inline;
   padding-top: 10px;
   grid-auto-flow: column;
 }
